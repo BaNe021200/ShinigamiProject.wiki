@@ -1,5 +1,3 @@
-# Shinigami Laser
-
 ## Objectif
 
 Réaliser un projet de qualité, testé et documenté à présenter sur une soutenance.
