@@ -1,4 +1,4 @@
-# Feuille de route
+## Feuille de route
 - (B) ouverture de compte client sécurisé avec des "tokens" (v. userbundle / swiftmailer)
 - (S) rechercher un client avec un numéro de carte 
 - (B) mise en place paiement paypal 
