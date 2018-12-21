@@ -1,1 +1,1 @@
-Welcome to the ShinigamiProject wiki!
+Welcome to the Shinigami Laser wiki !
