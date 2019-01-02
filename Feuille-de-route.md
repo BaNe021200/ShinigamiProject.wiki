@@ -1,4 +1,4 @@
-## Feuille de route / Création de l'interface
+## Création de l'interface
 
 ### Front office / Interface client (ShiniPlayer)
 - (B) formulaire des joueurs (ShiniPlayer) 
@@ -7,6 +7,6 @@
 - (S) upload image dans formulaire sous forme de service
 - (B) génération du cardCode du client
 
-### Back office / Interface administration (shinigami)
+### Back office / Interface administration (ShiniStaff)
 - (S) formulaire des admins (ShiniStaff, ShiniAdmin)
 - (S) rechercher un client avec un numéro de carte 
