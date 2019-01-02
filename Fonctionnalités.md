@@ -1,8 +1,12 @@
-## Feuille de route
-- (B) ouverture de compte client sécurisé avec des "tokens" (v. userbundle / swiftmailer)
-- (S) rechercher un client avec un numéro de carte 
-- (B) mise en place paiement paypal 
-- (B) génération du cardCode du client
-- (S) upload image dans formulaire sous forme de service
-- (S) gérer la création des utilisateurs du site (ShiniPlayer, ShiniStaff, ShiniAdmin)
+## Feuille de route / Création de l'interface
 
+### Front office / Interface client (ShiniPlayer)
+- (B) formulaire des joueurs (ShiniPlayer) 
+- (B) ouverture de compte client sécurisé avec des "tokens" (v. userbundle / swiftmailer)
+- (B) mise en place paiement paypal 
+- (S) upload image dans formulaire sous forme de service
+- (B) génération du cardCode du client
+
+### Back office / Interface administration (shinigami)
+- (S) formulaire des admins (ShiniStaff, ShiniAdmin)
+- (S) rechercher un client avec un numéro de carte 
