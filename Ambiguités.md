@@ -7,3 +7,6 @@ On doit pouvoir afficher ces informations mais pour l'instant il n'est pas prév
 
 ---
 Un jeu peu avoir lieu (virtuellement) dans plusieurs centres.
+
+---
+Un client peut avoir plusieurs codes carte.
