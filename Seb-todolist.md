@@ -7,4 +7,5 @@
 ## ImageSaver
 - faire la fonction sanitifyImage
 - utiliser dropify (et corriger bug du champ input qui reste visible)
+- gérer l'image par défaut (associer une image en fonction de l'entité, et lui attribuer un numéro unique)
 
