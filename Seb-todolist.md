@@ -7,5 +7,4 @@
 ## ImageSaver
 - faire la fonction sanitifyImage
 - utiliser dropify (et corriger bug du champ input qui reste visible)
-- gérer les exceptions liées à l'absence de constante directory dans l'entité qui reçoit l'image
 
