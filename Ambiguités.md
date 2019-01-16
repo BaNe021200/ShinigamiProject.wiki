@@ -10,5 +10,6 @@ Un jeu peu avoir lieu (virtuellement) dans plusieurs centres.
 
 ---
 Un client peut avoir plusieurs codes carte.
+
 ---
 Les cartes sont construites en fonctions des informations fournies par ShiniGami (N° de centre, de client, Checksum)
